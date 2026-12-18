@@ -1,1 +1,17 @@
 /* Add CSS Styling */
+.primary-btn,
+.secondary-btn {
+    font-size: 28px;
+    font-family: Helvetica, "Times New Roman", sans-serif;
+}
+
+/* Unique styles */
+.primary-btn {
+    background-color: #000;
+    color: #ffffff;
+}
+
+.secondary-btn {
+    background-color: yellow;
+    color: black;
+}
