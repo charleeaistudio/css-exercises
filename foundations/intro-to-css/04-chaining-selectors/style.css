@@ -1,1 +1,13 @@
 /* Add CSS Styling */
+/* Matches an element with BOTH "avatar" and "proportioned" classes */
+.avatar.proportioned {
+    width: 300px;
+    height: auto;
+}
+
+/* Matches an element with BOTH "avatar" and "distorted" */
+.avatar.distorted {
+    width: 200px;
+    height: 400px;
+}
+
